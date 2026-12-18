@@ -6,36 +6,12 @@ class Solution {
             return root;
         }
 
-        Deque<Node> queue = new ArrayDeque<>();
-        queue.offer(root);
-        
-        
+        if(root.left!=null) root.left.next = root.right;
 
-        while (!queue.isEmpty()) {
-            int levelSize = queue.size();
+        if(root.right!=null && root.next!=null) root.right.next = root.next.left;
 
-            
-
-            for (int i = 0; i < levelSize; i++) {
-                Node curr = queue.poll();
-
-                if(i==levelSize-1) curr.next=null;
-
-                else curr.next = queue.peek();
-
-                if (curr.left != null) {
-                    queue.offer(curr.left);
-                }
-
-                if (curr.right != null) {
-                    queue.offer(curr.right);
-                }
-            }
-
-            
-        }
-
-        
+        connect(root.left);
+        connect(root.right);
 
         return root;
     }

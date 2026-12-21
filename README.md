@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/vcancode/DSA-PUSHES/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/vcancode/DSA-PUSHES/tree/master/0061-rotate-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vcancode/DSA-PUSHES/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [2074-reverse-nodes-in-even-length-groups](https://github.com/vcancode/DSA-PUSHES/tree/master/2074-reverse-nodes-in-even-length-groups) |
 ## Bit Manipulation
 |  |
 | ------- |

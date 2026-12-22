@@ -7,9 +7,9 @@ class Solution {
         int n = s.length();
         int k = words.length;
         int len = words[0].length();
-        int totalLen = k * len;
+        
 
-        if (n < totalLen) return ans;
+        if (n < k*len) return ans;
 
         Map<String, Integer> wordCount = new HashMap<>();
 

@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/vcancode/DSA-PUSHES/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/vcancode/DSA-PUSHES/tree/master/0227-basic-calculator-ii) |
 | [0282-expression-add-operators](https://github.com/vcancode/DSA-PUSHES/tree/master/0282-expression-add-operators) |
+| [0445-add-two-numbers-ii](https://github.com/vcancode/DSA-PUSHES/tree/master/0445-add-two-numbers-ii) |
 | [0836-rectangle-overlap](https://github.com/vcancode/DSA-PUSHES/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/vcancode/DSA-PUSHES/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/vcancode/DSA-PUSHES/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/vcancode/DSA-PUSHES/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/vcancode/DSA-PUSHES/tree/master/0061-rotate-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vcancode/DSA-PUSHES/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0445-add-two-numbers-ii](https://github.com/vcancode/DSA-PUSHES/tree/master/0445-add-two-numbers-ii) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/vcancode/DSA-PUSHES/tree/master/2074-reverse-nodes-in-even-length-groups) |
 ## Bit Manipulation
 |  |
@@ -354,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/vcancode/DSA-PUSHES/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/vcancode/DSA-PUSHES/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/vcancode/DSA-PUSHES/tree/master/0402-remove-k-digits) |
+| [0445-add-two-numbers-ii](https://github.com/vcancode/DSA-PUSHES/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/vcancode/DSA-PUSHES/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/vcancode/DSA-PUSHES/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/vcancode/DSA-PUSHES/tree/master/0503-next-greater-element-ii) |

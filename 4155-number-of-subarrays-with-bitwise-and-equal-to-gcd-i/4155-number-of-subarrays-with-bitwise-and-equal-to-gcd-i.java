@@ -12,12 +12,12 @@ class Solution {
         }
     }
 
-    static int GCD(int a, int b) {
+    public int GCD(int a, int b) {
         if (b == 0) return a;
         return GCD(b, a % b);
     }
 
-    static int ck(int l1, int r1, int l2, int r2) {
+    public int ck(int l1, int r1, int l2, int r2) {
         int a = Math.max(l1, l2);
         int b = Math.min(r1, r2);
 

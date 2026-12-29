@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vcancode/DSA-PUSHES/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0130-surrounded-regions](https://github.com/vcancode/DSA-PUSHES/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/vcancode/DSA-PUSHES/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/vcancode/DSA-PUSHES/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0662-maximum-width-of-binary-tree) |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vcancode/DSA-PUSHES/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0130-surrounded-regions](https://github.com/vcancode/DSA-PUSHES/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/vcancode/DSA-PUSHES/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/vcancode/DSA-PUSHES/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0662-maximum-width-of-binary-tree) |
@@ -488,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vcancode/DSA-PUSHES/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/vcancode/DSA-PUSHES/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/vcancode/DSA-PUSHES/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0662-maximum-width-of-binary-tree) |
@@ -505,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vcancode/DSA-PUSHES/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/vcancode/DSA-PUSHES/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/vcancode/DSA-PUSHES/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/vcancode/DSA-PUSHES/tree/master/0662-maximum-width-of-binary-tree) |

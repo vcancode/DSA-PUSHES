@@ -62,9 +62,8 @@ public TreeNode parent(TreeNode root, int target) {
     TreeNode right = parent(root.right,target);
 
     if(left!=null) return left;
-    else if(right!=null) return right;
+    else return right;
 
-    return null;
 }
 
 }

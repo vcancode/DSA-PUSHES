@@ -1,25 +1,41 @@
-// Java implementation
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
 class Solution {
-    int index = 0; // tracks position in preorder
-
+    int index = 0;
     public TreeNode buildTree(int[] preorder, int[] inorder) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-        for (int i = 0; i < inorder.length; i++) {
-            map.put(inorder[i], i); // map inorder value to its index
+        HashMap<Integer,Integer> mp = new HashMap<>();
+
+        for(int i=0;i<inorder.length;i++){
+            mp.put(inorder[i],i);
         }
-        return helper(preorder, 0, inorder.length - 1, map);
+
+        TreeNode head  = helper(preorder,0,preorder.length-1,mp);
+
+        return head;
     }
 
-    private TreeNode helper(int[] preorder, int start, int end, HashMap<Integer, Integer> map) {
-        if (start > end) return null;
+    public TreeNode helper(int[] preorder,int start,int end,HashMap<Integer,Integer> mp){
+        if(start>end) return null;
+        int rootval = preorder[index++];
+        int idx = mp.get(rootval);
 
-        int rootVal = preorder[index++];
-        TreeNode node = new TreeNode(rootVal);
+        TreeNode node = new TreeNode(rootval);
 
-        int inorderIndex = map.get(rootVal);
-
-        node.left = helper(preorder, start, inorderIndex - 1, map);
-        node.right = helper(preorder, inorderIndex + 1, end, map);
+        node.left=helper(preorder,start,idx-1,mp);
+        node.right = helper(preorder,idx+1,end,mp);
 
         return node;
     }

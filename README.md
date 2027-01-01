@@ -351,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/vcancode/DSA-PUSHES/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/vcancode/DSA-PUSHES/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/vcancode/DSA-PUSHES/tree/master/0349-intersection-of-two-arrays) |
 | [0456-132-pattern](https://github.com/vcancode/DSA-PUSHES/tree/master/0456-132-pattern) |
 | [0713-subarray-product-less-than-k](https://github.com/vcancode/DSA-PUSHES/tree/master/0713-subarray-product-less-than-k) |
@@ -586,4 +587,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/vcancode/DSA-PUSHES/tree/master/0124-binary-tree-maximum-path-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/vcancode/DSA-PUSHES/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

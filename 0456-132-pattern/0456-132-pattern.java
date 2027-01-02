@@ -1,15 +1,23 @@
 class Solution {
     public boolean find132pattern(int[] nums) {
-        int n=nums.length;
-        int nums3=Integer.MIN_VALUE,nums2;
-        Stack<Integer> st = new  Stack<>();
-        for(int i=n-1;i>=0;i--){
-            if(nums[i]<nums3) return true;
+        Stack<int[]> st =  new Stack<>(); // rendu vishayalu 1) element , 2) aa element ki next smaller element yedi ???
 
-            while(!st.isEmpty() && nums[i]>st.peek()) nums3=st.pop();
+        int min = Integer.MAX_VALUE;
 
-            st.push(nums[i]);
+        for(int x:nums){
             
+            while(!st.isEmpty() &&  st.peek()[0]<x) st.pop();
+
+            if(!st.isEmpty()){
+                int num = st.peek()[0];
+                int  nummin = st.peek()[1];
+
+                if(num>x && nummin<x) return true;
+            }
+
+            st.push(new int[]{x,min});
+
+            min=Math.min(x,min);
         }
 
         return false;
